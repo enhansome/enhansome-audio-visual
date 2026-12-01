@@ -1700,7 +1700,7 @@
             "open_issues": 20,
             "owner": "Rudrabha",
             "repo": "Lip2Wav",
-            "stars": 716,
+            "stars": 715,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -2798,7 +2798,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:09:28.131Z",
+    "last_updated": "2026-12-01T00:00:13.118Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of different papers and datasets in various areas of audio-visual processing",
