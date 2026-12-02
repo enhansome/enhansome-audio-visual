@@ -1,6 +1,6 @@
 # Awesome Audio-Visual: with stars
 
-A curated list of papers and datsets for various audio-visual tasks, inspired by [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,671 | 🐛 97 | 📅 2024-05-17.
+A curated list of papers and datsets for various audio-visual tasks, inspired by [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) ⭐ 23,674 | 🐛 97 | 📅 2024-05-17.
 
 ## Contents
 
@@ -182,7 +182,7 @@ A curated list of papers and datsets for various audio-visual tasks, inspired by
 
 #### Lightweight Audio-Visual Model
 
-* [Multimodal Transformer Distillation for Audio-Visual Synchronization](https://arxiv.org/abs/2210.15563) - Chen, X., et al. (ICASSP 2024) [\[Code\]](https://github.com/xjchenGit/MTDVocaLiST) ⭐ 29 | 🐛 0 | 🌐 Python | 📅 2024-04-03
+* [Multimodal Transformer Distillation for Audio-Visual Synchronization](https://arxiv.org/abs/2210.15563) - Chen, X., et al. (ICASSP 2024) [\[Code\]](https://github.com/xjchenGit/MTDVocaLiST) ⭐ 30 | 🐛 0 | 🌐 Python | 📅 2024-04-03
 
 #### Audio-Visual Navigation/RL
 
@@ -215,7 +215,7 @@ A curated list of papers and datsets for various audio-visual tasks, inspired by
 * [Jointly Learning Visual and Auditory Speech Representations from Raw Data](https://openreview.net/pdf?id=BPwIgvf5iQ) - Haliassos, A., Ma, P., Mira, R., Petridis, S., & Pantic, M. (ICLR 2023) [\[code\]](https://github.com/ahaliassos/raven) ⭐ 82 | 🐛 5 | 🌐 Python | 📅 2025-02-27
 * [You said that?](http://www.robots.ox.ac.uk/~vgg/publications/2017/Chung17b/chung17b.pdf) - Son Chung, J., Jamaludin, A., & Zisserman, A. (BMVC 2017) [\[project page\]](http://www.robots.ox.ac.uk/~vgg/software/yousaidthat/) [\[code\]](https://github.com/joonson/yousaidthat) ⭐ 72 | 🐛 5 | 🌐 Matlab | 📅 2018-04-29(trained model, evaluation code)
 * [Learning to Have an Ear for Face Super-Resolution](http://openaccess.thecvf.com/content_CVPR_2020/papers/Meishvili_Learning_to_Have_an_Ear_for_Face_Super-Resolution_CVPR_2020_paper.pdf) - Meishvili, G., Jenni, S., & Favaro, P. (CVPR 2020) [\[project page\]](https://gmeishvili.github.io/ear_for_face_super_resolution/index.html) [\[code\]](https://github.com/gmeishvili/ear_for_face_super_resolution) ⭐ 55 | 🐛 2 | 🌐 Python | 📅 2020-07-20
-* [Watch or Listen: Robust Audio-Visual Speech Recognition with Visual Corruption Modeling and Reliability Scoring](https://openaccess.thecvf.com/content/CVPR2023/papers/Hong_Watch_or_Listen_Robust_Audio-Visual_Speech_Recognition_With_Visual_Corruption_CVPR_2023_paper.pdf) - Hong, J., Kim, M., Choi, J., & Ro, Y. M. (CVPR 2023) [\[code\]](https://github.com/joannahong/AV-RelScore) ⭐ 36 | 🐛 1 | 🌐 Python | 📅 2023-06-20
+* [Watch or Listen: Robust Audio-Visual Speech Recognition with Visual Corruption Modeling and Reliability Scoring](https://openaccess.thecvf.com/content/CVPR2023/papers/Hong_Watch_or_Listen_Robust_Audio-Visual_Speech_Recognition_With_Visual_Corruption_CVPR_2023_paper.pdf) - Hong, J., Kim, M., Choi, J., & Ro, Y. M. (CVPR 2023) [\[code\]](https://github.com/joannahong/AV-RelScore) ⭐ 36 | 🐛 3 | 🌐 Python | 📅 2023-06-20
 * [Seeing voices and hearing faces: Cross-modal biometric matching](http://www.robots.ox.ac.uk/~vgg/publications/2018/Nagrani18a/nagrani18a.pdf) - Nagrani, A., Albanie, S., & Zisserman, A. (CVPR 2018) [\[project page\]](http://www.robots.ox.ac.uk/~vgg/research/CMBiometrics/)[\[code\]](https://github.com/a-nagrani/SVHF-Net) ⭐ 32 | 🐛 4 | 🌐 Matlab | 📅 2018-08-22(trained moodel only)
 * [Audio-Driven Neural Gesture Reenactment With Video Motion Graphs](https://openaccess.thecvf.com/content/CVPR2022/papers/Zhou_Audio-Driven_Neural_Gesture_Reenactment_With_Video_Motion_Graphs_CVPR_2022_paper.pdf) - Zhou, Y., Yang, J., Li, D., Saito, J., Aneja, D., & Kalogerakis, E. (CVPR 2022) [\[code\]](https://github.com/yzhou359/vid-reenact) ⭐ 29 | 🐛 6 | 📅 2022-03-28
 * [Seeking the Shape of Sound: An Adaptive Framework for Learning Voice-Face Association](https://arxiv.org/pdf/2103.07293.pdf) - Wen, P., Xu, Q., Jiang, Y., Yang, Z., He, Y., & Huang, Q. (CVPR 2021) [\[code\]](https://github.com/KID-7391/seeking-the-shape-of-sound) ⭐ 19 | 🐛 1 | 🌐 Python | 📅 2021-06-08
@@ -363,4 +363,4 @@ Please feel free to send me [pull requests](https://github.com/krantiparida/awes
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
