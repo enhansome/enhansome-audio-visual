@@ -19,7 +19,7 @@
             "open_issues": 10,
             "owner": "YapengTian",
             "repo": "AVE-ECCV18",
-            "stars": 212,
+            "stars": 211,
             "topics": [
               "audio-visual-events",
               "audio-visual-learning",
@@ -179,7 +179,7 @@
             "open_issues": 1,
             "owner": "OpenNLPLab",
             "repo": "FNAC_AVL",
-            "stars": 30,
+            "stars": 31,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -369,7 +369,7 @@
             "open_issues": 11,
             "owner": "hangzhaomit",
             "repo": "Sound-of-Pixels",
-            "stars": 393,
+            "stars": 388,
             "topics": [
               "computer-vision",
               "cross-modality",
@@ -395,7 +395,7 @@
             "open_issues": 18,
             "owner": "facebookresearch",
             "repo": "VisualVoice",
-            "stars": 249,
+            "stars": 248,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -630,7 +630,7 @@
             "open_issues": 26,
             "owner": "marl",
             "repo": "openl3",
-            "stars": 606,
+            "stars": 609,
             "topics": [
               "audio",
               "deep-learning",
@@ -684,7 +684,7 @@
             "open_issues": 4,
             "owner": "OpenNLPLab",
             "repo": "AVSBench",
-            "stars": 424,
+            "stars": 425,
             "topics": [
               "audio-visual-learning",
               "audio-visual-segmentation",
@@ -710,7 +710,7 @@
             "open_issues": 12,
             "owner": "hche11",
             "repo": "VGGSound",
-            "stars": 360,
+            "stars": 361,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -728,10 +728,10 @@
             "language": "Python",
             "license": "BSD-2-Clause",
             "last_commit": "2024-03-20T08:54:13Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "YuanGongND",
             "repo": "cav-mae",
-            "stars": 292,
+            "stars": 293,
             "topics": [
               "audio",
               "audio-processing",
@@ -779,7 +779,7 @@
             "open_issues": 11,
             "owner": "rowanz",
             "repo": "merlot_reserve",
-            "stars": 146,
+            "stars": 147,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1390,7 +1390,7 @@
             "open_issues": 5,
             "owner": "facebookresearch",
             "repo": "visual-acoustic-matching",
-            "stars": 72,
+            "stars": 71,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1516,7 +1516,7 @@
             "open_issues": 56,
             "owner": "facebookresearch",
             "repo": "sound-spaces",
-            "stars": 474,
+            "stars": 473,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1537,7 +1537,7 @@
             "open_issues": 56,
             "owner": "facebookresearch",
             "repo": "sound-spaces",
-            "stars": 474,
+            "stars": 473,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1602,11 +1602,11 @@
             "id": 569518584,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2024-06-26T12:51:53Z",
-            "open_issues": 675,
+            "last_commit": "2026-12-24T12:37:18Z",
+            "open_issues": 559,
             "owner": "OpenTalker",
             "repo": "SadTalker",
-            "stars": 14231,
+            "stars": 14287,
             "topics": [
               "audio-driven-talking-face",
               "cvpr2023",
@@ -1637,7 +1637,7 @@
             "open_issues": 56,
             "owner": "facebookresearch",
             "repo": "av_hubert",
-            "stars": 994,
+            "stars": 998,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1679,7 +1679,7 @@
             "open_issues": 42,
             "owner": "Hangz-nju-cuhk",
             "repo": "Talking-Face-Generation-DAVS",
-            "stars": 810,
+            "stars": 809,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1700,7 +1700,7 @@
             "open_issues": 20,
             "owner": "Rudrabha",
             "repo": "Lip2Wav",
-            "stars": 715,
+            "stars": 714,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1721,7 +1721,7 @@
             "open_issues": 56,
             "owner": "facebookresearch",
             "repo": "sound-spaces",
-            "stars": 474,
+            "stars": 473,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1763,7 +1763,7 @@
             "open_issues": 20,
             "owner": "a-nagrani",
             "repo": "VGGVox",
-            "stars": 402,
+            "stars": 401,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1784,7 +1784,7 @@
             "open_issues": 26,
             "owner": "jixinya",
             "repo": "EVP",
-            "stars": 311,
+            "stars": 310,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1833,7 +1833,7 @@
             "open_issues": 26,
             "owner": "lelechen63",
             "repo": "ATVGnet",
-            "stars": 259,
+            "stars": 255,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1854,7 +1854,7 @@
             "open_issues": 5,
             "owner": "oawiles",
             "repo": "X2Face",
-            "stars": 249,
+            "stars": 246,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1922,7 +1922,7 @@
             "open_issues": 16,
             "owner": "JingLi513",
             "repo": "Audio2Gestures",
-            "stars": 152,
+            "stars": 153,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -1961,10 +1961,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-02-27T00:06:14Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "ahaliassos",
             "repo": "raven",
-            "stars": 82,
+            "stars": 83,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -2197,7 +2197,7 @@
             "open_issues": 51,
             "owner": "google-research",
             "repo": "mint",
-            "stars": 560,
+            "stars": 559,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -2266,7 +2266,7 @@
             "open_issues": 17,
             "owner": "researchmm",
             "repo": "MM-Diffusion",
-            "stars": 455,
+            "stars": 453,
             "topics": [
               "audio-generation",
               "content-creation",
@@ -2558,7 +2558,7 @@
             "open_issues": 0,
             "owner": "JuanFMontesinos",
             "repo": "Solos",
-            "stars": 24,
+            "stars": 23,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:12.784Z"
@@ -2798,7 +2798,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:50:27.073Z",
+    "last_updated": "2027-01-01T18:49:19.323Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of different papers and datasets in various areas of audio-visual processing",
@@ -2810,7 +2810,7 @@
       "open_issues": 4,
       "owner": "krantiparida",
       "repo": "awesome-audio-visual",
-      "stars": 780,
+      "stars": 782,
       "topics": [
         "audio-visual",
         "awesome",
